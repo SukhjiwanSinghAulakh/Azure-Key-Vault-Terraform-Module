@@ -3,7 +3,7 @@ resource "azurerm_key_vault" "kv" {
 
   name = "${lower(var.environment)}-kv-${each.value.name}"
 
-  location = each.value..location
+  location = each.value.location
 
   resource_group_name = data.azurerm_resource_group.rg[each.key].name
 
