@@ -11,6 +11,7 @@ variable "key_vaults" {
 
     name                = string
     resource_group_name = string
+     location               = string
     tenant_id           = string
 
     sku_name = optional(string, "standard")
